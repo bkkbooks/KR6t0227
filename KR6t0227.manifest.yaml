@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0227/v1
+canonical_location: https://kanripo.org/bkk/KR6t0227/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0227_001.yaml, hash: 'sha256:fe1b02c7d5141101113ecd25d70f97cdc2c2b5bfe763add895c22f1aa19db097'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0227_001.markers.yaml, hash: 'sha256:8b070e4d89239e8a307e15cfc5c2a51cff186099e4e76346e10931b1bb3c793c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 7708
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0227_T_001-0042b13.h.1
+    span:
+    - body
+    - 0
+    - 7708
+  label: 眞言淨菩提心私記
+  type: section
+  level: 2
+metadata:
+  title: 眞言淨菩提心私記
+  identifiers:
+    krp: KR6t0227
+    canon: T
+    vol: '79'
+    'no': '2521'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0227.xml
+  edition:
+    short: bkk
+hash: sha256:f5b0951b76581e17e21969b9081122620ba7c5ed6c6e1b9fda57cc52c4fa4db9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0227/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0227/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0227_001-T.yaml, hash: 'sha256:a87003db75ed700fff1b7d4fed3e6a23178f6beffd45b2104d06ba75633fd197'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0227_001-T.markers.yaml, hash: 'sha256:a7d7521fde9ff3a5f918f0d23c573270458afe20c48277f226584491f8c501dd'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 7708
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0227_T_001-0042b13.h.1
+    span:
+    - body
+    - 0
+    - 7708
+  label: 眞言淨菩提心私記
+  type: section
+  level: 2
+metadata:
+  title: 眞言淨菩提心私記
+  identifiers:
+    krp: KR6t0227
+    canon: T
+    vol: '79'
+    'no': '2521'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0227.xml
+  edition:
+    short: T
+hash: sha256:ff8b87140711dff255d76fca66136713da62bb9d62d0c5ab12d7412fd10e5b15
